@@ -1,0 +1,15 @@
+{
+ "name": "Plan medijskog praćenja",
+ "short_name": "MV plan",
+ "start_url": "./?go=1",
+ "display": "browser",
+ "background_color": "#13235b",
+ "theme_color": "#13235b",
+ "icons": [
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
